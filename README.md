@@ -1,127 +1,183 @@
+# OPTIK Ecosystem
 
-# Solana dApp Scaffold Next
+> AI-Powered Solana DeFi Platform with 4-Click Memecoin Launcher
 
-The Solana dApp Scaffold repos are meant to house good starting scaffolds for ecosystem developers to get up and running quickly with a front end client UI that integrates several common features found in dApps with some basic usage examples. Wallet Integration. State management. Components examples. Notifications. Setup recommendations.
+![OPTIK Banner](https://via.placeholder.com/1200x400/0A0A0F/00D4FF?text=OPTIK+Ecosystem)
 
-Responsive                     |  Desktop
-:-------------------------:|:-------------------------:
-![](scaffold-mobile.png)  |  ![](scaffold-desktop.png)
+## 🚀 Features
 
-## Getting Started
+### 4-Click Memecoin Launcher
+- **Step 1**: Token Identity (name, symbol, logo)
+- **Step 2**: Tokenomics (supply, allocations)
+- **Step 3**: Social Links & Security Settings
+- **Step 4**: Review & Launch
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+### OPTIK GPT - AI Security Assistant
+- Token security scanning
+- Rug pull & honeypot detection
+- Market analysis & trading signals
+- Launch guidance & DeFi strategies
 
-The responsive version for wallets and wallet adapter may not function or work as expected for mobile based on plugin and wallet compatibility. For more code examples and implementations please visit the [Solana Cookbook](https://solanacookbook.com/)
+### DEX - Decentralized Exchange
+- Instant token swaps
+- Low slippage trading
+- Liquidity pools
+- Route optimization
 
-## Installation
+### Staking Vaults
+- 5 Tiers: Bronze → Diamond
+- APY: 5% → 25%
+- Auto-compounding
+- Governance voting power
+
+### Quantum Casino
+- Provably fair games
+- Crash, Dice, Slots, Coinflip
+- Live betting feed
+- XP & rewards system
+
+### Governance
+- Community proposals
+- Token-weighted voting
+- On-chain execution
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript (strict mode)
+- **Styling**: Tailwind CSS
+- **Animation**: Framer Motion
+- **State**: Zustand
+- **Blockchain**: Solana (@solana/web3.js)
+- **Wallets**: Solana Wallet Adapter
+
+## 📦 Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/optik-ecosystem/optik-app.git
+cd optik-app
+
+# Install dependencies
 npm install
-# or
-yarn install
+
+# Set up environment variables
+cp .env.example .env.local
+
+# Run development server
+npm run dev
 ```
 
-## Build and Run
+## 🔧 Environment Variables
 
-Next, run the development server:
+```env
+# Network
+NEXT_PUBLIC_NETWORK=devnet
+NEXT_PUBLIC_MAINNET_RPC=https://api.mainnet-beta.solana.com
+NEXT_PUBLIC_DEVNET_RPC=https://api.devnet.solana.com
+
+# Program IDs
+NEXT_PUBLIC_TOKEN_FACTORY_ID=your_program_id
+NEXT_PUBLIC_DEX_ID=your_program_id
+NEXT_PUBLIC_STAKING_ID=your_program_id
+
+# API Keys (optional)
+NEXT_PUBLIC_ANTHROPIC_API_KEY=your_api_key
+```
+
+## 📁 Project Structure
+
+```
+optik-ecosystem/
+├── app/                    # Next.js App Router pages
+│   ├── page.tsx           # Dashboard
+│   ├── launch/            # Memecoin launcher
+│   ├── dex/               # DEX swap interface
+│   ├── staking/           # Staking vaults
+│   ├── casino/            # Casino games
+│   ├── vault/             # Yield vaults
+│   ├── governance/        # DAO governance
+│   ├── ai/                # OPTIK GPT assistant
+│   ├── analytics/         # Protocol analytics
+│   └── settings/          # User settings
+├── components/
+│   ├── ai/                # AI chat components
+│   ├── dashboard/         # Dashboard widgets
+│   ├── dex/               # DEX components
+│   ├── launch/            # Launcher components
+│   ├── layout/            # Layout components
+│   └── providers/         # Context providers
+├── lib/
+│   ├── constants.ts       # App constants
+│   ├── store.ts           # Zustand stores
+│   └── utils.ts           # Utility functions
+└── types/
+    └── index.ts           # TypeScript types
+```
+
+## 🎨 Design System
+
+### Colors
+- **Primary (Blue)**: `#00D4FF`
+- **Secondary (Purple)**: `#8B5CF6`
+- **Accent (Green)**: `#00FF88`
+- **Pink**: `#FF00FF`
+- **Background**: `#0A0A0F`
+- **Surface**: `#1A1A2E`
+
+### Components
+- Glassmorphism cards with backdrop blur
+- Neon glow effects
+- Gradient borders
+- Animated hover states
+
+## 🔐 Security Features
+
+- Anti-snipe protection (first 2 blocks)
+- Anti-whale limits (max wallet %)
+- Automatic LP locking
+- Contract ownership controls
+- AI-powered security scanning
+
+## 📱 Responsive Design
+
+- Mobile-first approach
+- Collapsible sidebar
+- Touch-friendly interactions
+- Optimized for all screen sizes
+
+## 🚀 Deployment
 
 ```bash
-npm run dev
-# or
-yarn dev
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Or deploy to Vercel
+vercel deploy
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📄 License
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+MIT License - see [LICENSE](LICENSE) for details.
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+## 🤝 Contributing
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
 
-## Features
+## 📞 Support
 
-Each Scaffold will contain at least the following features:
+- **Discord**: [discord.gg/optik](https://discord.gg/optik)
+- **Twitter**: [@optikeco](https://twitter.com/optikeco)
+- **Telegram**: [t.me/optikeco](https://t.me/optikeco)
 
-```
-Wallet Integration with Auto Connec / Refresh
+---
 
-State Management
-
-Components: One or more components demonstrating state management
-
-Web3 Js: Examples of one or more uses of web3 js including a transaction with a connection provider
-
-Sample navigation and page changing to demonstate state
-
-Clean Simple Styling 
-
-Notifications (optional): Example of using a notification system
-
-```
-
-A Solana Components Repo will be released in the near future to house a common components library.
-
-
-### Structure
-
-The scaffold project structure may vary based on the front end framework being utilized. The below is an example structure for the Next js Scaffold.
- 
-```
-├── public : publically hosted files
-├── src : primary code folders and files 
-│   ├── components : should house anything considered a resuable UI component
-│   ├── contexts` : any context considered reusable and useuful to many compoennts that can be passed down through a component tree
-│   ├── hooks` : any functions that let you 'hook' into react state or lifecycle features from function components
-│   ├── models` : any data structure that may be reused throughout the project
-│   ├── pages` : the pages that host meta data and the intended `View` for the page
-│   ├── stores` : stores used in state management
-│   ├── styles` : contain any global and reusable styles
-│   ├── utils` : any other functionality considered reusable code that can be referenced
-│   ├── views` : contains the actual views of the project that include the main content and components within
-style, package, configuration, and other project files
-
-```
-
-## Contributing
-
-Anyone is welcome to create an issue to build, discuss or request a new feature or update to the existing code base. Please keep in mind the following when submitting an issue. We consider merging high value features that may be utilized by the majority of scaffold users. If this is not a common feature or fix, consider adding it to the component library or cookbook. Please refer to the project's architecture and style when contributing. 
-
-If submitting a feature, please reference the project structure shown above and try to follow the overall architecture and style presented in the existing scaffold.
-
-### Committing
-
-To choose a task or make your own, do the following:
-
-1. [Add an issue](https://github.com/solana-dev-adv/solana-dapp-next/issues/new) for the task and assign it to yourself or comment on the issue
-2. Make a draft PR referencing the issue.
-
-The general flow for making a contribution:
-
-1. Fork the repo on GitHub
-2. Clone the project to your own machine
-3. Commit changes to your own branch
-4. Push your work back up to your fork
-5. Submit a Pull request so that we can review your changes
-
-**NOTE**: Be sure to merge the latest from "upstream" before making a 
-pull request!
-
-You can find tasks on the [project board](https://github.com/solana-dev-adv/solana-dapp-next/projects/1) 
-or create an issue and assign it to yourself.
-
-
-## Learn More Next Js
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Built with 💜 by the OPTIK Team
+# oe
